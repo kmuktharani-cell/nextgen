@@ -1,0 +1,125 @@
+/* Page background */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to bottom right, #ebf8ff, #dbeafe, #bfdbfe);
+}
+
+/* Card */
+.login-card {
+  background: #fff;
+  border: 1px solid #bfdbfe;
+  border-radius: 2rem;
+  width: 90%;
+  max-width: 400px;
+  padding: 2rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+  transition: all 0.5s ease;
+}
+.login-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 30px 70px rgba(0, 80, 200, 0.25);
+}
+
+/* Heading */
+.login-heading {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.login-heading h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #1e40af;
+  letter-spacing: 0.05em;
+  transition: letter-spacing 0.5s ease;
+}
+.login-heading h1:hover {
+  letter-spacing: 0.15em;
+}
+.login-heading p {
+  color: #3b82f6;
+  margin-top: 0.5rem;
+}
+
+/* Form */
+.login-form .form-group {
+  margin-bottom: 1.25rem;
+}
+.login-form label {
+  display: block;
+  font-size: 0.875rem;
+  color: #1e40af;
+  margin-bottom: 0.25rem;
+}
+.login-form input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 1rem;
+  background: #ebf8ff;
+  color: #1e3a8a;
+  border: 1px solid #bfdbfe;
+  outline: none;
+  transition: all 0.3s ease;
+}
+.login-form input:focus {
+  background: #fff;
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.3);
+}
+.login-form input:hover {
+  background: #fff;
+}
+
+/* Options */
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.875rem;
+  color: #3b82f6;
+  margin-bottom: 1.25rem;
+}
+.form-options label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+.form-options label:hover {
+  color: #1e40af;
+}
+.form-options a:hover {
+  color: #1e40af;
+  text-decoration: underline;
+}
+
+/* Button */
+.login-form button {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 9999px;
+  background: linear-gradient(to right, #2563eb, #3b82f6);
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.125rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+.login-form button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 40px rgba(0, 90, 200, 0.4);
+}
+.login-form button:active {
+  transform: scale(0.95);
+}
+
+/* Footer */
+.login-footer {
+  text-align: center;
+  color: #3b82f6;
+  font-size: 0.875rem;
+  margin-top: 1.5rem;
+}
